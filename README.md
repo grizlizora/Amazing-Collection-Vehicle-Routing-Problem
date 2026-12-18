@@ -47,6 +47,8 @@ Source : [**Google**](https://developers.google.com/optimization/routing/vrp)
 
  ![img](https://camo.githubusercontent.com/fecbd0d8de2e329f94c8a56f9ba2dc33031622f9/68747470733a2f2f692e696d6775722e636f6d2f45494463416c482e706e67) 
 
+ 7. **np-opt (Verified Hybrid CPU Solver for CVRP, TSP & SAT, MIT)** : https://github.com/grizlizora/np-opt
+
 ---
 
 ***Thanks for Reading... If you have more resources to add. Please take pull and Submit***...!!!
